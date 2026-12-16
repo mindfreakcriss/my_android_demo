@@ -13,9 +13,18 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.example.chapter03.utls.DateUtils;
 
-public class MainActivityBtn extends AppCompatActivity {
+//自己的activity继承 View.OnClickListener , 然后通过ID进行不同的事件监听回调
+public class MainActivityBtn extends AppCompatActivity implements View.OnClickListener {
 
     private TextView textView;
+
+    @Override
+    public void onClick(View v) {
+        if (v.getId() == R.id.btn) {
+            String desc = String.format("%s you click button: %s", DateUtils.getNowTime(),((Button)v).getText());
+            textView.setText(desc);
+        }
+    }
 
     //初始化情况，注意生命周期
     @Override
@@ -23,11 +32,8 @@ public class MainActivityBtn extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main_btn);
-        textView = findViewById(R.id.tv_result); //只会执行1次
-    }
-
-    public void doClick(View view) {
-        String desc = String.format("%s you click button: %s", DateUtils.getNowTime(),((Button)view).getText());
-        textView.setText(desc);
+        textView = findViewById(R.id.tv_result);
+        Button btn = findViewById(R.id.btn);
+        btn.setOnClickListener(this); //绑定事件，全局继承写法
     }
 }
