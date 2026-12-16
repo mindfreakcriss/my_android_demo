@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">Chapter03</string>
     <string name="text_name">hello world</string>
+    <string name="btn_1">启用按钮</string>
+    <string name="btn_2">禁用按钮</string>
+    <string name="btn_3">btn_3</string>
+    <string name="text_1">原始内容</string>
 </resources>
