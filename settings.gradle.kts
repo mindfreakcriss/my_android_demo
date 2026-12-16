@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "my_android_demo"
 include(":app")
+include(":chapter03")
