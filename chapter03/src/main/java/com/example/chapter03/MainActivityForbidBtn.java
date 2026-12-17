@@ -43,7 +43,7 @@ public class MainActivityForbidBtn extends AppCompatActivity implements View.OnC
             btn3.setEnabled(false);
             btn3.setTextColor(Color.GRAY);
         } else if (id == R.id.btn_3) {
-            String desc = "click sth";
+            String desc = "click hello";
             textView.setText(desc);
         }
     }
