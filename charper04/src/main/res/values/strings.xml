@@ -6,4 +6,6 @@
     <string name="weather">今天天气不错</string>
     <string name="btn_send">把这数据发送出去</string>
     <string name="btn_response">返回应答数据</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>

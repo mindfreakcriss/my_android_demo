@@ -9,7 +9,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.My_android_demo">
         <activity
-            android:name=".MetaDataActivity"
+            android:name=".FragmentAcitivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -17,10 +17,10 @@
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!--元数据配置SDK接入用得比较多-->
+            <!-- 元数据配置SDK接入用得比较多 -->
             <meta-data
-                android:name="weather" android:value="晴天"
-                />
+                android:name="weather"
+                android:value="晴天" />
         </activity>
         <activity
             android:name=".ActFinishActivity"
