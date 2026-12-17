@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">charper04</string>
+    <string name="jump">跳转到下一个页面</string>
+    <string name="finish">完成</string>
+    <string name="tips">返回上一个页面</string>
+    <string name="weather">今天天气不错</string>
+    <string name="btn_send">把这数据发送出去</string>
+    <string name="btn_response">返回应答数据</string>
+</resources>
